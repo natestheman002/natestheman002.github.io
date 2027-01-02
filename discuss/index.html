@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discuss — Nathan Grouns</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="Nathan Grouns (RSS)" href="../feed.xml">
+  <link rel="blyg-manifest" href="../blyg.json">
+  <link rel="me" href="https://github.com/natestheman002">
+  <link rel="me" href="https://nathangrouns.substack.com">
+  <link rel="webmention" href="https://webmention.io/natestheman002.github.io/webmention">
+  <link rel="stylesheet" href="https://webmention.io/assets/webmention-render.css">
+  <script src="https://webmention.io/js/webmention-render.js" defer></script>
+  <script src="../preview.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-header-top">
+        <a class="site-brand" href="../">Nathan Grouns</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../">Start Here</a>
+        <a href="../h/">Paths</a>
+        <a href="../notes/">Notes</a>
+        <a href="../drafts/">Drafts</a>
+        <a href="../published/">Published</a>
+          <a href="../archive/">Archive</a>
+        </nav>
+      </div>
+      <nav class="site-nav-meta" aria-label="Feeds and links">
+        <a href="../feed.xml">RSS</a>
+        <a href="../blyg.json">blyg.json</a>
+        <a href="https://nathangrouns.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <h1 id="discuss-heading">Discuss or Express Interest</h1>
+      <p id="discuss-sub">Pick any working draft or essay below to preload its title, permanent URL, and reply options.</p>
+    </section>
+    <div id="discuss-context"></div>
+    <section class="discuss-card" id="discuss-picker-box" style="margin-top:1rem;">
+      <h2>Choose a piece from the workbench</h2>
+      <p>Select any draft or essay to load its context card and discussion doors.</p>
+      <input id="discuss-search" class="discuss-picker" type="search" placeholder="Filter drafts and essays by title or number..." autocomplete="off">
+      <select id="discuss-select" class="discuss-picker" size="6" aria-label="Choose a draft or essay"></select>
+    </section>
+    <div id="discuss-doors" class="discuss-grid"></div>
+    <script>
+    (function () {
+      function esc(s) {
+        return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; });
+      }
+      function copyText(text, btn) {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(text).then(function () {
+          var prev = btn.textContent;
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = prev; }, 1800);
+        });
+      }
+      fetch("manifest.json").then(function (r) { return r.json(); }).then(function (data) {
+        var items = data.items || {};
+        var allList = Object.keys(items).map(function (k) { return items[k]; }).sort(function (a, b) {
+          return a.title.localeCompare(b.title);
+        });
+        var sel = document.getElementById("discuss-select");
+        var search = document.getElementById("discuss-search");
+
+        function fillSelect(filter) {
+          var q = (filter || "").trim().toLowerCase();
+          sel.innerHTML = "";
+          allList.forEach(function (it) {
+            var label = (it.code ? it.code + " — " : "") + it.title + " (" + it.role + ")";
+            if (q && label.toLowerCase().indexOf(q) === -1) return;
+            var opt = document.createElement("option");
+            opt.value = it.id;
+            opt.textContent = label;
+            sel.appendChild(opt);
+          });
+        }
+        fillSelect("");
+        search.addEventListener("input", function () { fillSelect(search.value); });
+
+        function renderItem(slug) {
+          var it = items[slug];
+          var ctx = document.getElementById("discuss-context");
+          var doors = document.getElementById("discuss-doors");
+          var heading = document.getElementById("discuss-heading");
+          var sub = document.getElementById("discuss-sub");
+          var pickerBox = document.getElementById("discuss-picker-box");
+          if (!it) {
+            heading.textContent = "Discuss or Express Interest";
+            sub.textContent = "Choose any working draft or published essay to preload its context and reply options.";
+            ctx.innerHTML = "";
+            doors.innerHTML = "";
+            pickerBox.style.display = "";
+            return;
+          }
+          pickerBox.style.display = "none";
+          var tag = it.code ? it.code + " · " : "";
+          heading.textContent = "Discuss: " + it.title;
+          sub.textContent = it.dek || "Pre-loaded context for sharing a reaction, counterexample, or question on this piece.";
+          var pathLinks = (it.paths || []).map(function (p) {
+            return '<a href="../h/' + encodeURIComponent(p.slug) + '/">' + esc(p.title) + '</a>';
+          }).join(" · ");
+          var copySnippet = "Re: " + (it.code ? it.code + " " : "") + it.title + " (" + it.url + ")";
+
+          ctx.innerHTML = '<div class="discuss-card">' +
+            '<div class="badge-row"><span class="badge ' + (it.role === "draft" ? "draft" : "published") + '">' + esc(it.role) + '</span> ' +
+            '<span>' + esc(tag) + '</span><a href="../' + esc(it.page) + '">&#8592; Back to piece</a></div>' +
+            (pathLinks ? '<p style="margin-top:0.65rem;"><strong>Reading path(s):</strong> ' + pathLinks + '</p>' : '') +
+            '<p style="margin-top:0.45rem;margin-bottom:0.6rem;"><strong>Permanent URL:</strong> <code>' + esc(it.url) + '</code></p>' +
+            '<div class="discuss-actions">' +
+              '<button type="button" class="discuss-copy-btn" id="copy-ref-btn">Copy title &amp; link</button>' +
+              '<button type="button" class="discuss-copy-btn" id="switch-piece-btn">Pick a different piece</button>' +
+            '</div>' +
+          '</div>';
+          document.getElementById("copy-ref-btn").addEventListener("click", function () { copyText(copySnippet, this); });
+          document.getElementById("switch-piece-btn").addEventListener("click", function () {
+            pickerBox.style.display = "";
+            search.focus();
+          });
+
+          var cards = [];
+          if (it.discussions && it.discussions.length) {
+            var dItems = it.discussions.map(function (d) {
+              var pLink = d.url
+                ? '<a href="' + esc(d.url) + '" target="_blank" rel="noopener noreferrer">' + esc(d.platform || "Discussion") + ' &#8599;</a>'
+                : esc(d.platform || "Discussion");
+              return '<li style="margin-bottom:0.4rem;"><code>' + esc(d.date || "undated") + '</code> · ' + pLink + (d.note ? ' — ' + esc(d.note) : '') + '</li>';
+            }).join("");
+            cards.push('<div class="discuss-card">' +
+              '<h2>Recorded discussions (' + it.discussions.length + ')</h2>' +
+              '<p>Preserved dates and summaries of reader conversations across platforms so durable threads do not vanish behind blurred timestamps.</p>' +
+              '<ul style="margin:0;padding-left:1.2rem;font-size:0.9rem;line-height:1.5;">' + dItems + '</ul>' +
+              '</div>');
+          }
+          if (it.substack_url) {
+            cards.push('<div class="discuss-card">' +
+              '<h2>Comment directly on Substack</h2>' +
+              '<p>This piece is live on Substack—comments there notify ' + esc(data.author) + ' immediately and stay public alongside other readers.</p>' +
+              '<div class="discuss-actions">' +
+                '<a class="discuss-btn" href="' + esc(it.substack_url.replace(/\/$/, "") + "/comments") + '" target="_blank" rel="noopener noreferrer">Open Substack comments &#8594;</a>' +
+              '</div></div>');
+          }
+          if (it.linkedin_url) {
+            cards.push('<div class="discuss-card">' +
+              '<h2>Join the LinkedIn discussion</h2>' +
+              '<p>Readers have already been discussing this essay on LinkedIn—add a comment or reaction directly on the thread.</p>' +
+              '<div class="discuss-actions">' +
+                '<a class="discuss-btn' + (it.substack_url ? ' secondary' : '') + '" href="' + esc(it.linkedin_url) + '" target="_blank" rel="noopener noreferrer">Open LinkedIn thread &#8594;</a>' +
+              '</div></div>');
+          }
+          if (it.facebook_url) {
+            cards.push('<div class="discuss-card">' +
+              '<h2>Join the Facebook discussion</h2>' +
+              '<p>This piece also has an active thread on Facebook.</p>' +
+              '<div class="discuss-actions">' +
+                '<a class="discuss-btn secondary" href="' + esc(it.facebook_url) + '" target="_blank" rel="noopener noreferrer">Open Facebook thread &#8594;</a>' +
+              '</div></div>');
+          }
+          if (data.github_repo) {
+            var ghTitle = "[Reader Interest] " + (it.code ? it.code + ": " : "") + it.title;
+            var ghBody = "**Piece:** [" + it.title + "](" + it.url + ")
+" +
+              "**Type:** " + it.role + "
+
+" +
+              "**What caught your attention, or where does a premise hold or break?**
+
+";
+            var ghUrl = "https://github.com/" + data.github_repo + "/issues/new?labels=reader-interest&title=" +
+              encodeURIComponent(ghTitle) + "&body=" + encodeURIComponent(ghBody);
+            cards.push('<div class="discuss-card">' +
+              '<h2>Open a pre-filled discussion note (GitHub)</h2>' +
+              '<p>Opens a pre-filled note carrying this exact title and permanent URL. Submitting notifies ' + esc(data.author) + ' and creates a public thread for this piece.</p>' +
+              '<div class="discuss-actions">' +
+                '<a class="discuss-btn' + (it.substack_url ? ' secondary' : '') + '" href="' + esc(ghUrl) + '" target="_blank" rel="noopener noreferrer">Open pre-filled note on GitHub &#8594;</a>' +
+              '</div></div>');
+          }
+          if (data.substack_profile_url || data.substack_thread_url) {
+            var sBtns = '<button type="button" class="discuss-copy-btn" id="copy-sub-btn">1. Copy title &amp; link</button>';
+            if (data.substack_thread_url) {
+              sBtns += '<a class="discuss-btn secondary" href="' + esc(data.substack_thread_url) + '" target="_blank" rel="noopener noreferrer">2. Comment on ' + esc(data.substack_thread_title) + ' &#8594;</a>';
+            }
+            if (data.substack_profile_url) {
+              sBtns += '<a class="discuss-btn secondary" href="' + esc(data.substack_profile_url) + '" target="_blank" rel="noopener noreferrer">Message on Substack &#8594;</a>';
+            }
+            cards.push('<div class="discuss-card">' +
+              '<h2>Reach out via Substack</h2>' +
+              '<p>Copy the draft name and link first, then paste it into a comment or direct message on Substack so ' + esc(data.author) + ' knows right away which piece you mean.</p>' +
+              '<div class="discuss-actions">' + sBtns + '</div></div>');
+          }
+          if (data.webmention_endpoint) {
+            cards.push('<div class="discuss-card">' +
+              '<h2>Reply from your own Blyg or IndieWeb site</h2>' +
+              '<p>Publish a reply linking to <code>' + esc(it.url) + '</code>. Webmentions are enabled on every page—verified replies show up on the piece itself and in Blygger Studio.</p>' +
+              '<div class="discuss-actions">' +
+                '<button type="button" class="discuss-copy-btn" id="copy-url-btn">Copy permanent URL</button>' +
+                (data.in_conversation_path ? '<a class="discuss-btn secondary" href="../' + esc(data.in_conversation_path) + '">Browse In Conversation &#8594;</a>' : '') +
+              '</div></div>');
+          }
+          doors.innerHTML = cards.join("");
+          var cs = document.getElementById("copy-sub-btn");
+          if (cs) cs.addEventListener("click", function () { copyText(copySnippet, this); });
+          var cu = document.getElementById("copy-url-btn");
+          if (cu) cu.addEventListener("click", function () { copyText(it.url, this); });
+        }
+
+        sel.addEventListener("change", function () {
+          if (sel.value) {
+            history.replaceState(null, "", "?item=" + encodeURIComponent(sel.value));
+            renderItem(sel.value);
+          }
+        });
+        var params = new URLSearchParams(window.location.search);
+        var initial = params.get("item") || "";
+        if (initial && !items[initial]) {
+          var byBlygId = allList.find(function (x) { return x.blyg_id === initial; });
+          if (byBlygId) initial = byBlygId.id;
+        }
+        if (initial && items[initial]) {
+          sel.value = initial;
+          renderItem(initial);
+        }
+      });
+    })();
+    </script>
+  </main>
+  <footer class="site-footer">
+    Published by Nathan Grouns ·
+    Blygger protocol 0.4 (static) ·
+    <a href="../feed.xml">feed.xml</a> ·
+    <a href="../blyg.json">blyg.json</a> ·
+    <a href="../items/index.json">items/index.json</a>
+  </footer>
+</body>
+</html>

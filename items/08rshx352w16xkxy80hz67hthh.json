@@ -1,0 +1,46 @@
+{
+  "blyg": "0.4",
+  "id": "08rshx352w16xkxy80hz67hthh",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/slowly-escaping-faithlessness/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-10-27T12:00:00Z",
+  "updated": "2026-12-30T09:26:00Z",
+  "version": 1,
+  "content_md": "# Slowly Escaping Faithlessness\n\n*Trading an enchanted script for revisable maps, dashboard signals, and chosen footing.*\n\n**[Read the full essay (7 min read · 1,619 words) →](https://natestheman002.github.io/f/slowly-escaping-faithlessness/)**",
+  "content_html": "<p><em>Trading an enchanted script for revisable maps, dashboard signals, and chosen footing.</em></p>\n<p><strong><a href=\"https://natestheman002.github.io/f/slowly-escaping-faithlessness/\">Read the full essay (7 min read · 1,619 words) →</a></strong></p>",
+  "content_hash": "sha256:dd50e94f69553f6af57ba7e35d480404bff07a9a0d525fa23d5c0aa7eeeef8bf",
+  "media": [],
+  "links": [
+    {
+      "id": "0m5r5ap3d5jk90phnz42hashh3"
+    },
+    {
+      "id": "0qbat4wm74rn98b47dpz75cx5h"
+    },
+    {
+      "id": "6scq6gg9ckwenpt32q1h55g5wn"
+    },
+    {
+      "id": "7a6jg8vkekmhsq42kawy5fwwa6"
+    },
+    {
+      "id": "7c6y1ya2b2252dkr8tesn4zq4v"
+    },
+    {
+      "id": "7kwgm5zm62e5x0d8pgj4cja6rd"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T09:26:00Z",
+      "note": "Working draft (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "blyg": "0.4",
+  "id": "1m8659gbcfvnevaj5a93zhe5wr",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/the-reality-we-construct/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-06-30T12:00:00Z",
+  "updated": "2026-12-30T08:05:00Z",
+  "version": 1,
+  "content_md": "# The Reality We Construct\n\n*Originally published August 29, 2026*\n\n*Companion pieces (workbench drafts):* *The Figure You Keep*, *Speaking for God, and Why I Try My Best Not To*, and *What Makes a Check a Check, and What Doesn't*.\n\n**[Read the full essay (2 min read · 488 words) →](https://natestheman002.github.io/f/the-reality-we-construct/)**",
+  "content_html": "<p><em>Originally published August 29, 2026</em></p>\n<p>I&#x27;ve come to realize my brain acts like a matching machine. I can walk into a room and quickly feel that a person is trustworthy, a joke is mean, or a rule is unfair. The feeling simply appears, bypassing conscious reasoning. My mind habitually sorts new experiences by matching them to earlier ones, and from what I&#x27;ve observed and read about psychology, this appears to be a widely shared condition. People drop experiences into broad categories: things to chase, things to fear, and things that seem safe to ignore (<a class=\"xref\" href=\"https://natestheman002.github.io/f/true-right-now-the-itch-and-the-scratch/\"><em>True Right Now, The Itch and the Scratch</em></a>).</p>\n<p>When a new situation closely resembles an old one, my brain hands me a verdict with a strong feeling of confidence. I&#x27;ve learned that this confidence largely indicates the new situation made a familiar match with something I had already decided earlier. My brain is giving me certainty on credit—spending it now, leaving verification for later.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-reality-we-construct/\">Read the full essay (2 min read · 488 words) →</a></strong></p>",
+  "content_hash": "sha256:a53fa1395e1a7693c9dabbdd9347e68c85d835f351acb111cba579ca5c698a76",
+  "media": [],
+  "links": [
+    {
+      "id": "0n4w2xb3btc4fzyc0q44xk4qtw"
+    },
+    {
+      "id": "1w1zr45y29fq0v31pzgvef15h2"
+    },
+    {
+      "id": "2g0dzdm0gdexxv0fp7wtfv0twk"
+    },
+    {
+      "id": "2ww20eak2k7zwn6xtk611hng63"
+    },
+    {
+      "id": "4nhzwzsqz1wbvp92hjm3jn6qkk"
+    },
+    {
+      "id": "6xxxk17h0f68cqfw4ch497d0tf"
+    },
+    {
+      "id": "70mkqcg45jrbkqb468b7mqs9v1"
+    },
+    {
+      "id": "7a6jg8vkekmhsq42kawy5fwwa6"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T08:05:00Z",
+      "note": "Published Archive (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

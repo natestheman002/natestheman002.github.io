@@ -1,0 +1,64 @@
+{
+  "blyg": "0.4",
+  "id": "5wjx1hjgrr9yembkgh19f6ra8t",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/the-trace-i-leave/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-07-07T12:00:00Z",
+  "updated": "2026-12-30T08:06:00Z",
+  "version": 1,
+  "content_md": "# The Trace I Leave\n\n*Giving Others a Piece of My Mind — originally published August 28, 2026*\n\n*Sources noted above:* Venkatesh Rao, \"[Search, Discovery, Pills, and Portals](https://contraptions.venkateshrao.com/p/search-discovery-pills-and-portals)\" (*[Contraptions](https://contraptions.venkateshrao.com/)*), on stigmergy and shared trails; Roger H. Barnsley, A. H. Thompson, and Paula E. Barnsley, \"Hockey Success and Birthdate: The Relative Age Effect,\" *CAHPER Journal* 51(8), 23–28 (1985), popularized in Malcolm Gladwell, *[Outliers](https://www.goodreads.com/book/show/3228917-outliers)* (2008); Renée DiResta, *[Invisible Rulers](https://www.goodreads.com/book/show/199372835-invisible-rulers)*; Douglas Hofstadter, *[I Am a Strange Loop](https://www.goodreads.com/book/show/123471.I_Am_a_Strange_Loop)*.\n\n*Companion pieces (workbench drafts):* *Handed to Me Finished*, *Signing for It*, *The Brochure, the Map, and the Wanted Poster*, *The Halo and the Outlaw Notice*, and *The Geometry of Illegibility*.\n\n**[Read the full essay (5 min read · 1,189 words) →](https://natestheman002.github.io/f/the-trace-i-leave/)**",
+  "content_html": "<p><em>Giving Others a Piece of My Mind — originally published August 28, 2026</em></p>\n<p>When an ant drops a grain of dirt on an existing pile, that pile tells the next ant what to do. The arrangement runs with a shared medium — no blueprint, boss, or direct conversation required. Entomologist Pierre-Paul Grassé called this <strong><a href=\"https://contraptions.venkateshrao.com/p/search-discovery-pills-and-portals\" class=\"ext\" target=\"_blank\" rel=\"noopener noreferrer\">stigmergy</a></strong> when he watched termites build massive mounds. Cyberneticist Francis Heylighen applied this idea to humans: people leave marks in a shared space, and those marks guide whoever comes next.</p>\n<p>My companion draft, <a class=\"xref\" href=\"https://natestheman002.github.io/f/the-hourglass-and-the-canvas/\"><em>The Hourglass and the Canvas</em></a>, looked at this on a huge scale, like Wikipedia. Here the same mechanism runs on a smaller scale: the exchange between one writer and one reader, or between my present self and my future self. Because a mark acts on whoever finds it—and because I hold no control over what a reader makes of it—my real job is leaving behind an honest thinking tool (<a class=\"xref\" href=\"https://natestheman002.github.io/f/the-recipe-and-the-dish/\"><em>The Recipe and the Dish</em></a>).</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-trace-i-leave/\">Read the full essay (5 min read · 1,189 words) →</a></strong></p>",
+  "content_hash": "sha256:ac1b1c992b5ac66c0a1675fc04fe9981bf64744ee003e652b79b1717402e6022",
+  "media": [],
+  "links": [
+    {
+      "id": "04yd9a0pmx0praw0n7pepa7r4w"
+    },
+    {
+      "id": "0ypg8ma4qsg2b9jb4y1702r5gk"
+    },
+    {
+      "id": "2cepd0p9v9c62f9zrzjr5y5hh4"
+    },
+    {
+      "id": "3nts64xhea0543jz36hmnajyp5"
+    },
+    {
+      "id": "4k7evnp3s9stez6epj8mtm3sxj"
+    },
+    {
+      "id": "4mjxp4bhrdt8nb8s7fr7z9qyjf"
+    },
+    {
+      "id": "60n2ez069yjx30bcast5xwzjve"
+    },
+    {
+      "id": "6rdy6bbtfws8nyks3pfy5mq5g9"
+    },
+    {
+      "id": "6vrtqaq6eszt88fjj3e7j8p52b"
+    },
+    {
+      "id": "6xxxk17h0f68cqfw4ch497d0tf"
+    },
+    {
+      "id": "70mkqcg45jrbkqb468b7mqs9v1"
+    },
+    {
+      "id": "7w0p4zdhyfwev8xccnxd3yzfkc"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T08:06:00Z",
+      "note": "Published Archive (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

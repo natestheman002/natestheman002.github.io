@@ -1,0 +1,115 @@
+{
+  "blyg": "0.4",
+  "id": "0p1k6cs1csgdvm20xyfew0r1gf",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/mean-girls-theory-as-a-curse/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-09-10T12:00:00Z",
+  "updated": "2026-12-30T10:04:00Z",
+  "version": 1,
+  "content_md": "# Mean Girls Theory as a Curse: Why Fixing the Problem Never Quite Fixes It\n\n*The lunch table problem — originally published August 4, 2026*\n\nIn *Mean Girls*, a lunch table with unassigned seats and no referee turns the whole cafeteria into a status contest: who sits where, who talks to whom, and who sits one slip away from getting frozen out. When a room burns its attention watching rank, almost nothing else gets built.\n\nAs Erik Hoel argued in [his *Astral Codex Ten* review of *The Dawn of Everything*](https://www.astralcodexten.com/p/your-book-review-the-dawn-of-everything), small hunter-gatherer bands before cities or courts faced a lifelong version of that same room. Below roughly 150 people, anonymity runs out—Robin Dunbar's ceiling for how many faces one brain can track—leaving thin margin for oddball invention, art, or unapproved ideas.\n\n**[Read the full essay (16 min read · 3,672 words) →](https://natestheman002.github.io/f/mean-girls-theory-as-a-curse/)**",
+  "content_html": "<p><em>The lunch table problem — originally published August 4, 2026</em></p>\n<p><em>Why formal institutions relocate the high-school cafeteria fight, six ways people respond when a group polices them hard, and how to tell a finite verdict from an infinite game.</em></p>\n<p>In <em>Mean Girls</em>, a lunch table with unassigned seats and no referee turns the whole cafeteria into a status contest: who sits where, who talks to whom, and who sits one slip away from getting frozen out. When a room burns its attention watching rank, almost nothing else gets built.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/mean-girls-theory-as-a-curse/\">Read the full essay (16 min read · 3,672 words) →</a></strong></p>",
+  "content_hash": "sha256:9b288f59063514771a84c8598d2e75392fc5a5ed57dde2dac8b26515ba7d688c",
+  "media": [],
+  "links": [
+    {
+      "id": "04yd9a0pmx0praw0n7pepa7r4w"
+    },
+    {
+      "id": "094v4z6sbwacbe7c6rep24nzt5"
+    },
+    {
+      "id": "0sa6m7mshw7xrcg6n7rhay1me7"
+    },
+    {
+      "id": "0t9jahcey300dwtyp4x5kzp2ge"
+    },
+    {
+      "id": "0ypg8ma4qsg2b9jb4y1702r5gk"
+    },
+    {
+      "id": "12rxww5621hq70zdk5gbw0bdw2"
+    },
+    {
+      "id": "138s1424sje4hwc2fk8yah9vgk"
+    },
+    {
+      "id": "1w1zr45y29fq0v31pzgvef15h2"
+    },
+    {
+      "id": "2g0dzdm0gdexxv0fp7wtfv0twk"
+    },
+    {
+      "id": "30hws7zc8da3r8yfbsczqjcd1w"
+    },
+    {
+      "id": "37g70xadg4kx35ze4ytka89s2n"
+    },
+    {
+      "id": "3bww13gzx4krngcdx77yrb3gv6"
+    },
+    {
+      "id": "3c50ys840smm5hf5fmdwhv3qg9"
+    },
+    {
+      "id": "3fbkyqfkdhe05sp9x9gqtv3s8c"
+    },
+    {
+      "id": "3fn91kst6spjx2f9rbxmzydtzc"
+    },
+    {
+      "id": "3nts64xhea0543jz36hmnajyp5"
+    },
+    {
+      "id": "42xhv57k59qvee8t8m05psa9cd"
+    },
+    {
+      "id": "4mjxp4bhrdt8nb8s7fr7z9qyjf"
+    },
+    {
+      "id": "4nhzwzsqz1wbvp92hjm3jn6qkk"
+    },
+    {
+      "id": "4x2tfe484dv49dh4wjmqdt2xda"
+    },
+    {
+      "id": "5z1sabtxgtnezx9vytkrncxzwb"
+    },
+    {
+      "id": "61239bh6ry3mp3kmvm27v68njr"
+    },
+    {
+      "id": "6478d80yx00m9gqesjkag3rzw8"
+    },
+    {
+      "id": "6a8qkwdtqxjzh3db8ksf1v9aeg"
+    },
+    {
+      "id": "6x176pcm01fpde09ssnkte547s"
+    },
+    {
+      "id": "7a3g1rstp60agma1ere41x0e0e"
+    },
+    {
+      "id": "7a6jg8vkekmhsq42kawy5fwwa6"
+    },
+    {
+      "id": "7fmgwpkdagyy4z7ps0axyrbxhd"
+    },
+    {
+      "id": "7nbtak23frsrf9zjhj9w52523m"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T10:04:00Z",
+      "note": "Initial Blyg pilot publication (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

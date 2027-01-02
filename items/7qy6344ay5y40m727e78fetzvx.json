@@ -1,0 +1,52 @@
+{
+  "blyg": "0.4",
+  "id": "7qy6344ay5y40m727e78fetzvx",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/the-golden-rule-the-silver-rule-and-power/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-04-21T12:00:00Z",
+  "updated": "2026-12-30T08:55:00Z",
+  "version": 1,
+  "content_md": "# The Golden Rule, the Silver Rule, and Power\n\n*Moral rules depend on the accountability structure underneath them: the Silver Rule holds a floor when power is uneven, while the Golden and Platinum Rules require shared exposure to consequences.*\n\nDifferent moral rules fit different conditions, extending several threads I began in *What Do We Really Mean by Fairness*. Some rules work when trust is strong and power is balanced. Other rules hold up when trust is weak or power is uneven.\n\nHigh ideals need the right structure underneath them. When that support is missing, those ideals turn into pressure or control. Moral rules live inside concrete arrangements of power and accountability.\n\n**[Read the full essay (7 min read · 1,639 words) →](https://natestheman002.github.io/f/the-golden-rule-the-silver-rule-and-power/)**",
+  "content_html": "<p><em>Moral rules depend on the accountability structure underneath them: the Silver Rule holds a floor when power is uneven, while the Golden and Platinum Rules require shared exposure to consequences.</em></p>\n<p>Different moral rules fit different conditions, extending several threads I began in <a class=\"xref\" href=\"https://natestheman002.github.io/f/what-do-we-really-mean-by-fairness/\"><em>What Do We Really Mean by Fairness</em></a>. Some rules work when trust is strong and power is balanced. Other rules hold up when trust is weak or power is uneven.</p>\n<p>High ideals need the right structure underneath them. When that support is missing, those ideals turn into pressure or control. Moral rules live inside concrete arrangements of power and accountability.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-golden-rule-the-silver-rule-and-power/\">Read the full essay (7 min read · 1,639 words) →</a></strong></p>",
+  "content_hash": "sha256:10e610d08cbcc58577659c26b930350807b4991f29e055436168f8844e86f8d5",
+  "media": [],
+  "links": [
+    {
+      "id": "1zajq1a95bbms0g3f59a22makg"
+    },
+    {
+      "id": "2mtx6dr3pztywpvhnarjp6j49k"
+    },
+    {
+      "id": "2ww20eak2k7zwn6xtk611hng63"
+    },
+    {
+      "id": "5esnqw75r4tsnz482k2t23x4yk"
+    },
+    {
+      "id": "5myzwc3cc0ggq4skcgb1vwwcck"
+    },
+    {
+      "id": "6646ytc8hwbzppjmf1y6fkd8gb"
+    },
+    {
+      "id": "6fj9g9hnkz4hed9jpj11h4b6ep"
+    },
+    {
+      "id": "7nzy0grswtpk5zz83ds50g8cy4"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T08:55:00Z",
+      "note": "Published Archive (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

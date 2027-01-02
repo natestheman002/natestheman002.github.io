@@ -1,0 +1,61 @@
+{
+  "blyg": "0.4",
+  "id": "07z5303pwg4wzt6vnkg78pkae3",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/fun-symbols-and-the-messy-beginning/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-04-14T12:00:00Z",
+  "updated": "2026-12-30T08:54:00Z",
+  "version": 1,
+  "content_md": "# Fun, Symbols, and the Messy Beginning\n\n*Lowering the cost of symbolic trial and error moves curiosity out of defensive rehearsing and back into live feedback, where play signals active learning across minds, tools, and groups.*\n\nA note from Paul Millerd set the starting point:\n\nThe thread continues from *Fractals of Mind: Patterns, Categories, and the Question of Meaning*, *Beliefs That Look Irrational, But Make Sense in Context*, and *Is It Worth It? Learning to Walk the Line Between Truth and Power*. It also connects to *The Shapes Beneath the Words: LLMs, vec2vec, and the Geometry of Meaning*.\n\n**[Read the full essay (9 min read · 2,160 words) →](https://natestheman002.github.io/f/fun-symbols-and-the-messy-beginning/)**",
+  "content_html": "<p><em>Lowering the cost of symbolic trial and error moves curiosity out of defensive rehearsing and back into live feedback, where play signals active learning across minds, tools, and groups.</em></p>\n<p>A note from Paul Millerd set the starting point:</p>\n<p>&quot;AI didn&#x27;t kill your value. It killed your identity bound up in suffering.&quot;</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/fun-symbols-and-the-messy-beginning/\">Read the full essay (9 min read · 2,160 words) →</a></strong></p>",
+  "content_hash": "sha256:c569ebff065ede6a786adc71443a72a869e71b0d8761755d13eb9803017afe84",
+  "media": [],
+  "links": [
+    {
+      "id": "07cxsr6bqnbmhap5tm6bfc1d0h"
+    },
+    {
+      "id": "0aysx3pz2z0fqa0ysfr8wq2qge"
+    },
+    {
+      "id": "15y666wh4v43hna2x5n2a77wn4"
+    },
+    {
+      "id": "1zajq1a95bbms0g3f59a22makg"
+    },
+    {
+      "id": "228b96tsavjxfpd76tg46nw6kr"
+    },
+    {
+      "id": "2tazm7yscw60kknnqtpzmnkpvj"
+    },
+    {
+      "id": "36db2aqwr8ggr0bfjdmtnqbb2f"
+    },
+    {
+      "id": "3wa42bxhhp14drtqqb3vmy4v77"
+    },
+    {
+      "id": "4m73h0gtq1w48b1rnct28zacsw"
+    },
+    {
+      "id": "52men0307st0ksme13t31zw661"
+    },
+    {
+      "id": "6xevkc96d0f5qrdvcjsbddn156"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T08:54:00Z",
+      "note": "Published Archive (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

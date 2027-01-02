@@ -1,0 +1,40 @@
+{
+  "blyg": "0.4",
+  "id": "4m73h0gtq1w48b1rnct28zacsw",
+  "kind": "fragment",
+  "version": 1,
+  "at": "2026-12-30T08:07:00Z",
+  "note": "Published Archive (Style Guide v3.3 edition)",
+  "pinned": true,
+  "origin": "https://natestheman002.github.io/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "content_md": "# LLMs, Language, and the Risk of Slop: Steering the Electric Bicycle of the Mind\n\n*How large language models scale false precision and average prose into slop, and what happens to logic, language, and meaning when fluency separates from understanding.*\n\nI read a piece by Venkatesh Rao, \"[LLMs as Index Funds](https://contraptions.venkateshrao.com/p/llms-as-index-funds),\" and it stayed with me. It captures a growing tension around large language models (LLMs) like ChatGPT: they generate fluent, convincing, seemingly intelligent prose at a scale with few precedents. What gets lost in that process? What becomes of originality, depth, and meaning when average phrasing is automated and available on demand?\n\nAn image on my Facebook feed echoed the same question: a beach scene showing intricate sandcastles—representing common critiques of AI—about to be swallowed by a massive wave labeled \"AI.\" The image lingered. The wave overwhelms the sandcastles regardless of how carefully they were built. Current critiques—\"LLMs hallucinate,\" \"they sound right but aren't right\"—may hold today, yet the wave moves quickly, and specific technical flaws may soon become historical footnotes.\n\n**[Read the full essay (8 min read · 1,741 words) →](https://natestheman002.github.io/f/llms-language-and-the-risk-of-slop/)**",
+  "content_html": "<p><em>How large language models scale false precision and average prose into slop, and what happens to logic, language, and meaning when fluency separates from understanding.</em></p>\n<p>I read a piece by Venkatesh Rao, &quot;<a href=\"https://contraptions.venkateshrao.com/p/llms-as-index-funds\" class=\"ext\" target=\"_blank\" rel=\"noopener noreferrer\">LLMs as Index Funds</a>,&quot; and it stayed with me. It captures a growing tension around large language models (LLMs) like ChatGPT: they generate fluent, convincing, seemingly intelligent prose at a scale with few precedents. What gets lost in that process? What becomes of originality, depth, and meaning when average phrasing is automated and available on demand?</p>\n<p>An image on my Facebook feed echoed the same question: a beach scene showing intricate sandcastles—representing common critiques of AI—about to be swallowed by a massive wave labeled &quot;AI.&quot; The image lingered. The wave overwhelms the sandcastles regardless of how carefully they were built. Current critiques—&quot;LLMs hallucinate,&quot; &quot;they sound right but aren&#x27;t right&quot;—may hold today, yet the wave moves quickly, and specific technical flaws may soon become historical footnotes.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/llms-language-and-the-risk-of-slop/\">Read the full essay (8 min read · 1,741 words) →</a></strong></p>",
+  "content_hash": "sha256:b1dbaa6ce6101930e4dc02d61271e1e2319474efbb22bd9c609993e341c9e9da",
+  "links": [
+    {
+      "id": "07cxsr6bqnbmhap5tm6bfc1d0h"
+    },
+    {
+      "id": "0aysx3pz2z0fqa0ysfr8wq2qge"
+    },
+    {
+      "id": "15y666wh4v43hna2x5n2a77wn4"
+    },
+    {
+      "id": "5ysjb9w0pwnd0wd47dwth7vqjn"
+    },
+    {
+      "id": "6rdy6bbtfws8nyks3pfy5mq5g9"
+    },
+    {
+      "id": "7c6y1ya2b2252dkr8tesn4zq4v"
+    },
+    {
+      "id": "7jg0a7jdxvq8d0f0wvv8bac67e"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "blyg": "0.4",
+  "id": "2c5tzxf1q41c39244164q5bkzp",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/worshippers-dilemma/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2025-06-17T12:00:00Z",
+  "updated": "2026-12-30T08:11:00Z",
+  "version": 1,
+  "content_md": "# Worshippers Dilemma\n\n*An examination of the gap between stated ideals—beauty, knowledge, competence, and authenticity—and the social strategies that govern how people pursue them.*\n\n**[Read the full essay (8 min read · 1,725 words) →](https://natestheman002.github.io/f/worshippers-dilemma/)**",
+  "content_html": "<p><em>An examination of the gap between stated ideals—beauty, knowledge, competence, and authenticity—and the social strategies that govern how people pursue them.</em></p>\n<p>&quot;Everybody worships. The only choice we get is what to worship.&quot; — David Foster Wallace</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/worshippers-dilemma/\">Read the full essay (8 min read · 1,725 words) →</a></strong></p>",
+  "content_hash": "sha256:6d76a785614f60f6dc68fbb6d1529c5d2e59e9625636b60d037d99e94bed149f",
+  "media": [],
+  "links": [
+    {
+      "id": "0m5r5ap3d5jk90phnz42hashh3"
+    },
+    {
+      "id": "15y666wh4v43hna2x5n2a77wn4"
+    },
+    {
+      "id": "3xbj5mag6dk0z6tevqzbrcvqq8"
+    },
+    {
+      "id": "4x2tfe484dv49dh4wjmqdt2xda"
+    },
+    {
+      "id": "6478d80yx00m9gqesjkag3rzw8"
+    },
+    {
+      "id": "6z66c62wdqfnywhgpjjjwm8h0x"
+    },
+    {
+      "id": "7j4ffrvx9nv05eaq4q32xjv9zg"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T08:11:00Z",
+      "note": "Published Archive (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

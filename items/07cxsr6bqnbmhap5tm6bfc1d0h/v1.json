@@ -1,0 +1,40 @@
+{
+  "blyg": "0.4",
+  "id": "07cxsr6bqnbmhap5tm6bfc1d0h",
+  "kind": "fragment",
+  "version": 1,
+  "at": "2026-12-30T08:28:00Z",
+  "note": "Published Archive (Style Guide v3.3 edition)",
+  "pinned": true,
+  "origin": "https://natestheman002.github.io/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "content_md": "# The Shapes Beneath the Words: LLMs, vec2vec, and the Geometry of Meaning\n\n*Independently trained language models converge on shared geometric spaces for meaning, raising a sharp tension between portable vector structure and the embodied narrative stakes that give human language its weight.*\n\nPart of growing up is discovering that familiar surfaces conceal deeper structure. Children assume adults have life figured out until adulthood arrives. Students treat mathematics as raw numbers until someone reveals its underlying pattern and poetry. Anyone tracking artificial intelligence can easily view large language models (LLMs) in the same surface-level way: as fancy text predictors, word engines, or parrots with broadband.\n\nThat surface reading misses what sits underneath the fluency. Inside these systems lie hidden shapes of meaning—mathematical structures that go beyond mimicking speech and may share kinship with thought itself. Recent research on embeddings and a method called `vec2vec` shows that independently trained LLMs converge on closely aligned internal representations. Across separate architectures, models arrive at matching answers and matching geometries of understanding.\n\n**[Read the full essay (7 min read · 1,681 words) →](https://natestheman002.github.io/f/the-shapes-beneath-the-words/)**",
+  "content_html": "<p><em>Independently trained language models converge on shared geometric spaces for meaning, raising a sharp tension between portable vector structure and the embodied narrative stakes that give human language its weight.</em></p>\n<p>Part of growing up is discovering that familiar surfaces conceal deeper structure. Children assume adults have life figured out until adulthood arrives. Students treat mathematics as raw numbers until someone reveals its underlying pattern and poetry. Anyone tracking artificial intelligence can easily view large language models (LLMs) in the same surface-level way: as fancy text predictors, word engines, or parrots with broadband.</p>\n<p>That surface reading misses what sits underneath the fluency. Inside these systems lie hidden shapes of meaning—mathematical structures that go beyond mimicking speech and may share kinship with thought itself. Recent research on embeddings and a method called <code>vec2vec</code> shows that independently trained LLMs converge on closely aligned internal representations. Across separate architectures, models arrive at matching answers and matching geometries of understanding.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-shapes-beneath-the-words/\">Read the full essay (7 min read · 1,681 words) →</a></strong></p>",
+  "content_hash": "sha256:921f5da47086f323a9b60b23a8496ce0af6065d41a8065cd0b744db6ea3199aa",
+  "links": [
+    {
+      "id": "15y666wh4v43hna2x5n2a77wn4"
+    },
+    {
+      "id": "4m73h0gtq1w48b1rnct28zacsw"
+    },
+    {
+      "id": "5df532s7xgj46d3m6pbe80zccj"
+    },
+    {
+      "id": "5ysjb9w0pwnd0wd47dwth7vqjn"
+    },
+    {
+      "id": "60n2ez069yjx30bcast5xwzjve"
+    },
+    {
+      "id": "6rdy6bbtfws8nyks3pfy5mq5g9"
+    },
+    {
+      "id": "7c6y1ya2b2252dkr8tesn4zq4v"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "blyg": "0.4",
+  "id": "3fn91kst6spjx2f9rbxmzydtzc",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/the-second-ladder/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-12-29T18:00:00Z",
+  "updated": "2026-12-30T10:05:00Z",
+  "version": 1,
+  "content_md": "# The Second Ladder\n\n*Why the pickiest rule-enforcer in a room is rarely the best at the job, why stuck places keep promoting them, and how to keep from grabbing the clipboard myself.*\n\nWhen Adam Scharpf and Christian Gläßel dug into the personnel archives of Argentina's military dictatorship from 1975 to 1983, they tracked who joined **Intelligence Battalion 601**—the army's secret-police unit running surveillance, interrogations, and crackdowns.\n\nMost people guessing from movies expect ruthless fanatics or elite insiders near the top of their class. The military academy records from Argentina's *Colegio Militar* showed the opposite.\n\n**[Read the full essay (9 min read · 2,136 words) →](https://natestheman002.github.io/f/the-second-ladder/)**",
+  "content_html": "<p><em>Why the pickiest rule-enforcer in a room is rarely the best at the job, why stuck places keep promoting them, and how to keep from grabbing the clipboard myself.</em></p>\n<p>When Adam Scharpf and Christian Gläßel dug into the personnel archives of Argentina&#x27;s military dictatorship from 1975 to 1983, they tracked who joined <strong>Intelligence Battalion 601</strong>—the army&#x27;s secret-police unit running surveillance, interrogations, and crackdowns.</p>\n<p>Most people guessing from movies expect ruthless fanatics or elite insiders near the top of their class. The military academy records from Argentina&#x27;s <em>Colegio Militar</em> showed the opposite.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-second-ladder/\">Read the full essay (9 min read · 2,136 words) →</a></strong></p>",
+  "content_hash": "sha256:9a9c2fd75442ffebb02b5919bba69d44fd73ae41104f2effe2a66fba20f67d2b",
+  "media": [],
+  "links": [
+    {
+      "id": "0n4w2xb3btc4fzyc0q44xk4qtw"
+    },
+    {
+      "id": "0p1k6cs1csgdvm20xyfew0r1gf"
+    },
+    {
+      "id": "0ssx0hwr1dddxe74etyj7x33gm"
+    },
+    {
+      "id": "0t9jahcey300dwtyp4x5kzp2ge"
+    },
+    {
+      "id": "1zajq1a95bbms0g3f59a22makg"
+    },
+    {
+      "id": "2g0dzdm0gdexxv0fp7wtfv0twk"
+    },
+    {
+      "id": "37g70xadg4kx35ze4ytka89s2n"
+    },
+    {
+      "id": "4x2tfe484dv49dh4wjmqdt2xda"
+    },
+    {
+      "id": "61239bh6ry3mp3kmvm27v68njr"
+    },
+    {
+      "id": "6x176pcm01fpde09ssnkte547s"
+    },
+    {
+      "id": "7a3g1rstp60agma1ere41x0e0e"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T10:05:00Z",
+      "note": "Initial Blyg pilot publication",
+      "pinned": true
+    }
+  ]
+}

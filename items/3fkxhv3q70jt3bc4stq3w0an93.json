@@ -1,0 +1,40 @@
+{
+  "blyg": "0.4",
+  "id": "3fkxhv3q70jt3bc4stq3w0an93",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/regret-either-way-why-boldness-still-matters/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-10-24T12:00:00Z",
+  "updated": "2026-12-30T09:23:00Z",
+  "version": 1,
+  "content_md": "# Regret Either Way: Why Boldness Still Matters\n\n*What a \"what-if-it-fails\" check misses, why waiting still has a price tag, and how writing both risks on paper helps pick a regret worth living with.*\n\n**[Read the full essay (3 min read · 776 words) →](https://natestheman002.github.io/f/regret-either-way-why-boldness-still-matters/)**",
+  "content_html": "<p><em>What a &quot;what-if-it-fails&quot; check misses, why waiting still has a price tag, and how writing both risks on paper helps pick a regret worth living with.</em></p>\n<p>&quot;Do it or don&#x27;t do it—you will regret both.&quot; — Søren Kierkegaard &quot;Whatever you choose, you&#x27;ll regret it. Because the problem isn&#x27;t in your choices; it&#x27;s in romanticizing a life you haven&#x27;t lived.&quot; — Salih Guney</p>\n<p>At first, those lines sound like something I might mutter after a terrible day when I am too tired to care. A closer look reveals Kierkegaard is making a pretty practical point: almost every real choice leaves something behind.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/regret-either-way-why-boldness-still-matters/\">Read the full essay (3 min read · 776 words) →</a></strong></p>",
+  "content_hash": "sha256:fbc75c46326cfc30ce6b8a4438dc7a688f14f0aaca5e228fa409801d8a78e56b",
+  "media": [],
+  "links": [
+    {
+      "id": "0aysx3pz2z0fqa0ysfr8wq2qge"
+    },
+    {
+      "id": "3bww13gzx4krngcdx77yrb3gv6"
+    },
+    {
+      "id": "40tmchjpwpmdp3d5gwq2hhqxzw"
+    },
+    {
+      "id": "7a6jg8vkekmhsq42kawy5fwwa6"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T09:23:00Z",
+      "note": "Working draft (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

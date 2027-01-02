@@ -1,0 +1,49 @@
+{
+  "blyg": "0.4",
+  "id": "14v08fs1zm681cepyr0v3g7v11",
+  "kind": "fragment",
+  "version": 1,
+  "at": "2026-12-30T08:03:00Z",
+  "note": "Published Archive (Style Guide v3.3 edition)",
+  "pinned": true,
+  "origin": "https://natestheman002.github.io/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "content_md": "# The Banality of Goodness\n\n*How institutions lose accountability through systems drift and signal substitution, and how rules that revise their own maps keep meaning anchored to consequence.*\n\nInstitutions sometimes drift when simplified signals begin replacing the realities they were meant to track.\n\nThat drift rests on a deeper structural bottleneck: the growing gap between what people inside a system learn and what the system itself can recognize and act on (*When Knowledge Grows Faster Than Understanding*).\n\n**[Read the full essay (14 min read · 3,140 words) →](https://natestheman002.github.io/f/the-banality-of-goodness/)**",
+  "content_html": "<p><em>How institutions lose accountability through systems drift and signal substitution, and how rules that revise their own maps keep meaning anchored to consequence.</em></p>\n<p>Institutions sometimes drift when simplified signals begin replacing the realities they were meant to track.</p>\n<p>That drift rests on a deeper structural bottleneck: the growing gap between what people inside a system learn and what the system itself can recognize and act on (<a class=\"xref\" href=\"https://natestheman002.github.io/f/when-knowledge-grows-faster-than-understanding/\"><em>When Knowledge Grows Faster Than Understanding</em></a>).</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-banality-of-goodness/\">Read the full essay (14 min read · 3,140 words) →</a></strong></p>",
+  "content_hash": "sha256:3fe3382de6f30ac095c42a72c825c4055a85f0527503b8aff64efd69e9fb61fa",
+  "links": [
+    {
+      "id": "06xa059ygc7sabbdc1kn7dtdr2"
+    },
+    {
+      "id": "0n4w2xb3btc4fzyc0q44xk4qtw"
+    },
+    {
+      "id": "15y666wh4v43hna2x5n2a77wn4"
+    },
+    {
+      "id": "1xantgj1rbzpcf6k3drt0ra9d3"
+    },
+    {
+      "id": "2mtx6dr3pztywpvhnarjp6j49k"
+    },
+    {
+      "id": "2tazm7yscw60kknnqtpzmnkpvj"
+    },
+    {
+      "id": "5myzwc3cc0ggq4skcgb1vwwcck"
+    },
+    {
+      "id": "5ysjb9w0pwnd0wd47dwth7vqjn"
+    },
+    {
+      "id": "7nbtak23frsrf9zjhj9w52523m"
+    },
+    {
+      "id": "7nzy0grswtpk5zz83ds50g8cy4"
+    }
+  ]
+}

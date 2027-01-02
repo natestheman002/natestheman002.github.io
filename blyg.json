@@ -1,0 +1,73 @@
+{
+  "blyg": "0.4",
+  "level": 2,
+  "generator": "writing-workbench-blygger/0.5.0",
+  "generator_url": "https://github.com/natestheman002/writing-workbench-blygger",
+  "site": "https://natestheman002.github.io/",
+  "title": "Nathan Grouns",
+  "author": {
+    "name": "Nathan Grouns",
+    "bio": "Essays on social mechanics, institutional candor, ordinary craft, and lived faith — published as a static Blyg.",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/natestheman002"
+      },
+      {
+        "label": "Substack",
+        "url": "https://nathangrouns.substack.com"
+      }
+    ]
+  },
+  "feed": "feed.xml",
+  "items": "items/index.json",
+  "updated": "2027-01-01T23:35:17Z",
+  "webmention": "https://webmention.io/natestheman002.github.io/webmention",
+  "hoppers": [
+    {
+      "title": "When Raising a Problem Turns Into an Attitude Audit",
+      "page": "h/attitude-audit/",
+      "feed": "h/attitude-audit/feed.xml"
+    },
+    {
+      "title": "When a Big System Hurts People and Everyone Says \"My Hands Are Tied\"",
+      "page": "h/hands-are-tied/",
+      "feed": "h/hands-are-tied/feed.xml"
+    },
+    {
+      "title": "When Someone Corners You With a Trick Question or a One-Word Label",
+      "page": "h/trick-questions-and-labels/",
+      "feed": "h/trick-questions-and-labels/feed.xml"
+    },
+    {
+      "title": "When Leaving a Strict Group Leaves Its Rules Running in Your Head",
+      "page": "h/leaving-a-strict-group/",
+      "feed": "h/leaving-a-strict-group/feed.xml"
+    },
+    {
+      "title": "When an Online Crowd Piles On — or Turns a Stranger Into a \"Monster\"",
+      "page": "h/online-crowds-and-monsters/",
+      "feed": "h/online-crowds-and-monsters/feed.xml"
+    },
+    {
+      "title": "When You Are Stuck Waiting for Full Certainty Before Moving",
+      "page": "h/waiting-for-certainty/",
+      "feed": "h/waiting-for-certainty/feed.xml"
+    },
+    {
+      "title": "When Someone Hides How the Trick Works Behind \"Secret Sauce\"",
+      "page": "h/secret-sauce-and-craft/",
+      "feed": "h/secret-sauce-and-craft/feed.xml"
+    },
+    {
+      "title": "Short Reads (1 to 5 Minutes) — Quick Entry Points",
+      "page": "h/short-reads/",
+      "feed": "h/short-reads/feed.xml"
+    },
+    {
+      "title": "In Conversation — Reader-Sparked Drafts & Discussions",
+      "page": "h/in-conversation/",
+      "feed": "h/in-conversation/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "blyg": "0.4",
+  "id": "38b3nwjhbzr64xh4v76vp9ey7w",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/childhood-marches-and-borrowed-anthems/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-12-11T12:00:00Z",
+  "updated": "2026-12-30T09:11:00Z",
+  "version": 1,
+  "content_md": "# Childhood Marches and Borrowed Anthems\n\n*How synchronized marches, Sunday-school choruses, and borrowed patriotic anthems wire loyalty into muscle memory long before a child can weigh the claims printed on the sign.*\n\nDuring World War II basic training in the U.S. Army, young historian William H. McNeill spent weeks marching in close-order drill on a dusty Texas parade ground and wondered why the military still bothered.\n\nClose-order formations had stopped making sense on battlefields a century earlier, once rifled guns and machine guns turned packed lines of infantry into easy targets. On paper, spending hours swinging arms and stomping boots in lockstep looked like obsolete theater.\n\n**[Read the full essay (5 min read · 1,111 words) →](https://natestheman002.github.io/f/childhood-marches-and-borrowed-anthems/)**",
+  "content_html": "<p><em>How synchronized marches, Sunday-school choruses, and borrowed patriotic anthems wire loyalty into muscle memory long before a child can weigh the claims printed on the sign.</em></p>\n<p>During World War II basic training in the U.S. Army, young historian William H. McNeill spent weeks marching in close-order drill on a dusty Texas parade ground and wondered why the military still bothered.</p>\n<p>Close-order formations had stopped making sense on battlefields a century earlier, once rifled guns and machine guns turned packed lines of infantry into easy targets. On paper, spending hours swinging arms and stomping boots in lockstep looked like obsolete theater.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/childhood-marches-and-borrowed-anthems/\">Read the full essay (5 min read · 1,111 words) →</a></strong></p>",
+  "content_hash": "sha256:f4f862da119cf9c00827b11329a326e1f621594b5f7ea8b8898ddef044b0dc5a",
+  "media": [],
+  "links": [
+    {
+      "id": "0gyd1hkrsd5jw4j9h2w51fd0qe"
+    },
+    {
+      "id": "0jwkq2g0d6fjtbh802c943s7n3"
+    },
+    {
+      "id": "0qbat4wm74rn98b47dpz75cx5h"
+    },
+    {
+      "id": "138s1424sje4hwc2fk8yah9vgk"
+    },
+    {
+      "id": "4x2tfe484dv49dh4wjmqdt2xda"
+    },
+    {
+      "id": "5myzwc3cc0ggq4skcgb1vwwcck"
+    },
+    {
+      "id": "6478d80yx00m9gqesjkag3rzw8"
+    },
+    {
+      "id": "70mkqcg45jrbkqb468b7mqs9v1"
+    },
+    {
+      "id": "7kwgm5zm62e5x0d8pgj4cja6rd"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T09:11:00Z",
+      "note": "Working draft (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}

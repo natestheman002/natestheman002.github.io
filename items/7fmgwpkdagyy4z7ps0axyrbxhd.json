@@ -1,0 +1,88 @@
+{
+  "blyg": "0.4",
+  "id": "7fmgwpkdagyy4z7ps0axyrbxhd",
+  "kind": "fragment",
+  "origin": "https://natestheman002.github.io/",
+  "page": "f/the-main-character-trap/",
+  "author": {
+    "name": "Nathan Grouns",
+    "url": "https://natestheman002.github.io/"
+  },
+  "created": "2026-08-26T12:00:00Z",
+  "updated": "2026-12-30T10:02:00Z",
+  "version": 1,
+  "content_md": "# The Main Character Trap\n\n*How Life Gets Turned into a Performance — originally published July 26, 2026*\n\n*Companion pieces (workbench drafts):* *The Machine in the Middle: Collecting When Anyone Fights*, *The Verdict Nobody Pronounced*, *Who Pays to Supply a Verdict*, *The Window and the Allergy*, *Following Christ*, *Flocking Together*, *The Figure You Keep*, *The Halo and the Outlaw Notice*, *What There Is to Hand Back*, and *What a Silence Can Be Read For*.\n\n**[Read the full essay (23 min read · 5,319 words) →](https://natestheman002.github.io/f/the-main-character-trap/)**",
+  "content_html": "<p><em>How Life Gets Turned into a Performance — originally published July 26, 2026</em></p>\n<p><a class=\"xref\" href=\"https://natestheman002.github.io/f/real-things-made-up-rules/\"><em>Real Things, Made-Up Rules</em></a> laid out the physical-reality-versus-social-reality split and introduced the digital stadium where that boundary blurs. Picking up where that piece left off develops the Inner Ring in full and follows the stadium into performance, identity, and the point where a script stops feeling optional. Companion drafts work adjacent angles of the same architecture: <a class=\"xref\" href=\"https://natestheman002.github.io/f/the-hourglass-and-the-canvas/\"><em>The Hourglass and the Canvas</em></a> examines attention and borrowed metrics, while <a class=\"xref\" href=\"https://natestheman002.github.io/f/who-holds-the-other-end/\"><em>Who Holds the Other End</em></a> develops the asymmetry between who captures a reward and who absorbs its cost.</p>\n<p>The cultural definition of sanity has swung across a wide arc. Mid-20th-century sanity often meant well-adjustedness — how neatly a mind complied with the rules of the surrounding machine. The more recent standard swung toward self-authorship instead: the expectation of building a personal story, asserting individual agency, marketing a unique identity. The swing didn&#x27;t arrive as freedom. It traded one cage for a different one.</p>\n<p><strong><a href=\"https://natestheman002.github.io/f/the-main-character-trap/\">Read the full essay (23 min read · 5,319 words) →</a></strong></p>",
+  "content_hash": "sha256:bcddc5fecc8aca4f978444f812f33dd7bdfa89a6e118b2b0c674b85e88eadbca",
+  "media": [],
+  "links": [
+    {
+      "id": "04yd9a0pmx0praw0n7pepa7r4w"
+    },
+    {
+      "id": "06xa059ygc7sabbdc1kn7dtdr2"
+    },
+    {
+      "id": "0gyd1hkrsd5jw4j9h2w51fd0qe"
+    },
+    {
+      "id": "0n4w2xb3btc4fzyc0q44xk4qtw"
+    },
+    {
+      "id": "0ssx0hwr1dddxe74etyj7x33gm"
+    },
+    {
+      "id": "0ypg8ma4qsg2b9jb4y1702r5gk"
+    },
+    {
+      "id": "12rxww5621hq70zdk5gbw0bdw2"
+    },
+    {
+      "id": "138s1424sje4hwc2fk8yah9vgk"
+    },
+    {
+      "id": "14v08fs1zm681cepyr0v3g7v11"
+    },
+    {
+      "id": "1xnab3hx3stw23k6j5cgzxjwe2"
+    },
+    {
+      "id": "2cepd0p9v9c62f9zrzjr5y5hh4"
+    },
+    {
+      "id": "2g0dzdm0gdexxv0fp7wtfv0twk"
+    },
+    {
+      "id": "3wa42bxhhp14drtqqb3vmy4v77"
+    },
+    {
+      "id": "4mjxp4bhrdt8nb8s7fr7z9qyjf"
+    },
+    {
+      "id": "61239bh6ry3mp3kmvm27v68njr"
+    },
+    {
+      "id": "6a8qkwdtqxjzh3db8ksf1v9aeg"
+    },
+    {
+      "id": "6x176pcm01fpde09ssnkte547s"
+    },
+    {
+      "id": "6xxxk17h0f68cqfw4ch497d0tf"
+    },
+    {
+      "id": "6ystqv1pre1xz2r3pjbvxjytg6"
+    },
+    {
+      "id": "70mkqcg45jrbkqb468b7mqs9v1"
+    }
+  ],
+  "changelog": [
+    {
+      "version": 1,
+      "at": "2026-12-30T10:02:00Z",
+      "note": "Initial Blyg pilot publication (Style Guide v3.3 edition)",
+      "pinned": true
+    }
+  ]
+}
